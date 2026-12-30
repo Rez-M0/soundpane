@@ -2,6 +2,10 @@
 
 A small volume mixer for Windows 10 and 11. Set the volume of every app and every output from one panel, and choose which speakers each app plays on.
 
+### [Download Soundpane 0.3.0](https://github.com/Rez-M0/soundpane/raw/main/dist/Soundpane.exe)
+
+For Windows 10 and 11, 64-bit. Free, no installer.
+
 <img src="docs/full.png" width="360" alt="The full panel, with outputs on top and apps below">
 
 Folded, it shrinks to one bar for your default output:
@@ -20,11 +24,11 @@ Folded, it shrinks to one bar for your default output:
 
 ## Install
 
-1. Download [`Soundpane.exe`](dist/Soundpane.exe).
+1. [Download `Soundpane.exe`](https://github.com/Rez-M0/soundpane/raw/main/dist/Soundpane.exe).
 2. Put it in a folder where it can stay, such as `C:\Tools\Soundpane`.
 3. Open it. There is no installer.
 
-The file is not signed, so Windows may show a warning the first time.
+The file is not signed, so Windows may show a warning the first time. If you trust it, choose **More info**, then **Run anyway**.
 
 SHA-256 of 0.3.0: `ef4e84b197ef6fb60cce16bc6f9735114e24724b40c1ba8102ffd56770f9db8b`
 
