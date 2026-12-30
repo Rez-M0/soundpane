@@ -6,6 +6,8 @@ A small volume mixer for Windows 10 and 11. Set the volume of every app and ever
 
 For Windows 10 and 11, 64-bit. Free, no installer.
 
+> **Windows will probably warn you the first time.** Soundpane is not signed with a code-signing certificate, such as one from Microsoft's Azure signing service, so Windows doesn't recognize it. [Here is how to allow it](#allow-soundpane-to-run).
+
 <img src="docs/full.png" width="360" alt="The full panel, with outputs on top and apps below">
 
 Folded, it shrinks to one bar for your default output:
@@ -28,9 +30,47 @@ Folded, it shrinks to one bar for your default output:
 2. Put it in a folder where it can stay, such as `C:\Tools\Soundpane`.
 3. Open it. There is no installer.
 
-The file is not signed, so Windows may show a warning the first time. If you trust it, choose **More info**, then **Run anyway**.
+Windows may block it the first time. The next section shows how to allow it.
 
-SHA-256 of 0.3.0: `ef4e84b197ef6fb60cce16bc6f9735114e24724b40c1ba8102ffd56770f9db8b`
+## Allow Soundpane to run
+
+Soundpane is not signed, so Windows can't tell who made it and may stop it from opening. You only need to allow it once for each version you download. Do this only if you got the file from this page.
+
+If your browser stops the download first, open its downloads list and choose **Keep**.
+
+### Option 1: when you open it for the first time
+
+1. Double-click `Soundpane.exe`.
+2. On the blue **Windows protected your PC** screen, click **More info**.
+3. Click **Run anyway**.
+
+### Option 2: in the file's Properties, before you open it
+
+1. Right-click `Soundpane.exe` and choose **Properties**.
+2. On the **General** tab, find **Security** at the bottom.
+3. Tick **Unblock**, then click **OK**.
+4. Open `Soundpane.exe`.
+
+If there is no **Unblock** box, the file is not blocked and you can just open it.
+
+### If it still won't open
+
+- **Smart App Control** on Windows 11 can block unsigned apps without offering **Run anyway**. Soundpane may not run on a PC where it is turned on.
+- On a work or school PC, your IT department may block unsigned apps.
+
+### Check that you have the right file
+
+Run this in PowerShell, in the folder with the file:
+
+```powershell
+Get-FileHash .\Soundpane.exe
+```
+
+For version 0.3.0 the result should be:
+
+```
+EF4E84B197EF6FB60CCE16BC6F9735114E24724B40C1BA8102FFD56770F9DB8B
+```
 
 ## Good to know
 
