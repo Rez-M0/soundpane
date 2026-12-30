@@ -1,0 +1,4 @@
+*.o
+src/c.exe
+src/l.ld
+__pycache__/
